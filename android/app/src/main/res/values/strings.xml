@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">RoadSaathi</string>
+    <string name="title_activity_main">RoadSaathi</string>
+    <string name="package_name">org.team31.roadsaathi</string>
+    <string name="custom_url_scheme">org.team31.roadsaathi</string>
+</resources>

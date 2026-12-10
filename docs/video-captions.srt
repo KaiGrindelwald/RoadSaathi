@@ -1,0 +1,24 @@
+﻿1
+00:00:00,000 --> 00:00:12,000
+Team 31: RoadSaathi.
+Real browser walkthrough; Android APK bundles the interface.
+
+2
+00:00:12,000 --> 00:00:27,000
+Choose a photograph or enter words.
+This actual OCR attempt failed; no successful reading is claimed.
+
+3
+00:00:27,000 --> 00:00:48,000
+Retake, ask someone or correct the words.
+Directions do not verify route safety.
+
+4
+00:00:48,000 --> 00:01:14,000
+Talk: type and show an original message.
+Translation and playback are separate choices. The other person can type.
+
+5
+00:01:14,000 --> 00:01:36,000
+Independent preferences. Interface and phrases open offline.
+Analysis needs HTTPS. Actual phone and TalkBack testing remains pending.

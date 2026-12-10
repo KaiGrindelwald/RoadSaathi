@@ -1,0 +1,21 @@
+@page{size:A4;margin:14mm 15mm 14mm 15mm}
+:root{--green:#174e3c;--ink:#1d2b25;--muted:#5d6b64;--line:#d5ddd6;--tint:#eef4ef}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Nirmala UI","Noto Sans","Noto Sans Devanagari","Noto Sans Telugu",Arial,sans-serif;font-size:9.3pt;line-height:1.38;color:var(--ink)}
+.doc-head{border-bottom:2px solid var(--green);margin-bottom:6px;padding-bottom:4px}
+.team{margin:0;font-size:8pt;letter-spacing:.06em;color:var(--green);font-weight:700}
+h1{margin:2px 0 0;font-size:15pt;line-height:1.2;color:var(--green)}
+h2{margin:9px 0 3px;font-size:11pt;color:var(--green);break-after:avoid}
+p{margin:0 0 5px}
+ul{margin:0 0 5px;padding-left:16px}
+li{margin-bottom:2px}
+table{width:100%;border-collapse:collapse;margin:3px 0 6px;font-size:8.4pt;break-inside:avoid}
+th,td{border:1px solid var(--line);padding:3px 5px;text-align:left;vertical-align:top}
+th{background:var(--tint);color:var(--green)}
+table.compact td{padding:2px 5px}
+.pipeline{display:flex;align-items:stretch;gap:3px;margin:4px 0 6px;font-size:7.6pt}
+.pipeline div{flex:1;border:1px solid var(--green);border-radius:5px;padding:3px 4px;background:var(--tint);line-height:1.25}
+.pipeline b{display:block;color:var(--green);font-size:8pt}
+.pipeline span{align-self:center;color:var(--green);font-weight:700}
+code{font-family:Consolas,monospace;font-size:8.2pt}
+.credits{margin-top:6px;font-size:7.8pt;color:var(--muted)}
