@@ -1,0 +1,143 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [6 0 R 8 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 6927 >>
+stream
+0.10 0.26 0.19 rg
+BT /F2 16 Tf 48 800 Td (TEAM 31 | M2: PROGRESS REPORT) Tj ET
+BT /F1 11 Tf 48 772.4 Td (RoadSaathi: accessible city signage in English, Hindi and Telugu \(use case 3: city signage\)) Tj ET
+BT /F2 11.5 Tf 48 744.55 Td (1. Current approach and changes since M1) Tj ET
+BT /F1 9.5 Tf 48 726.025 Td (The pipeline from M1 is built and runs on a laptop; the same web app installs on Android phones) Tj ET
+BT /F1 9.5 Tf 48 713.1999999999999 Td (\(physical-phone testing is pending\): photo or speech -> OCR / ASR -> Bhashini translation -> LLM) Tj ET
+BT /F1 9.5 Tf 48 700.3749999999999 Td (interpretation grounded only in the sign -> translation -> Bhashini TTS, with captions throughout. Changes) Tj ET
+BT /F1 9.5 Tf 48 687.5499999999998 Td (since M1:) Tj ET
+BT /F1 9.5 Tf 50 669.7249999999998 Td (-) Tj ET
+BT /F1 9.5 Tf 60 669.7249999999998 Td (Ask about this sign: a typed or spoken question goes through ASR -> MT -> LLM -> MT -> TTS. The question) Tj ET
+BT /F1 9.5 Tf 60 656.8999999999997 Td (and answer languages are independent, e.g. ask in Hindi and hear the answer in Telugu. Every answer) Tj ET
+BT /F1 9.5 Tf 60 644.0749999999997 Td (lists which service handled each step and how long it took.) Tj ET
+BT /F1 9.5 Tf 50 629.2499999999997 Td (-) Tj ET
+BT /F1 9.5 Tf 60 629.2499999999997 Td (Vision step \(new\): a vision-capable LLM returns verbatim multi-script text, pictograms, arrows as clock) Tj ET
+BT /F1 9.5 Tf 60 616.4249999999996 Td (positions and a photo-quality verdict. It runs alongside local OCR, and agreement between the two is) Tj ET
+BT /F1 9.5 Tf 60 603.5999999999996 Td (reported. Traffic and pedestrian signals are described but never declared safe to cross.) Tj ET
+BT /F1 9.5 Tf 50 588.7749999999995 Td (-) Tj ET
+BT /F1 9.5 Tf 60 588.7749999999995 Td (Blind-first capture \(changed\): a guided camera speaks framing cues \(too dark, hold steady, point at the) Tj ET
+BT /F1 9.5 Tf 60 575.9499999999995 Td (sign\) and takes the photo itself once the frame is sharp; gallery photos get an on-device blur, exposure) Tj ET
+BT /F1 9.5 Tf 60 563.1249999999994 Td (and size check that asks for a retake before any network call. The M1 "confirm these words match the) Tj ET
+BT /F1 9.5 Tf 60 550.2999999999994 Td (sign" checkbox could not be used without sight, so it is replaced by a spoken read-back \("I read ...) Tj ET
+BT /F1 9.5 Tf 60 537.4749999999993 Td (Press Yes or Retake"\).) Tj ET
+BT /F1 9.5 Tf 50 522.6499999999993 Td (-) Tj ET
+BT /F1 9.5 Tf 60 522.6499999999993 Td (Accessible output first: the LLM explanation now leads the result and is what read-aloud speaks. A) Tj ET
+BT /F1 9.5 Tf 60 509.8249999999993 Td (before/after panel compares a plain AI assistant answer \(same model, no accessibility rules\) with ours,) Tj ET
+BT /F1 9.5 Tf 60 496.9999999999993 Td (by word count, listening time and formatting symbols.) Tj ET
+BT /F1 9.5 Tf 50 482.17499999999933 Td (-) Tj ET
+BT /F1 9.5 Tf 60 482.17499999999933 Td (A specific feature per condition, chosen in an opt-in onboarding dialog or suggested from interaction) Tj ET
+BT /F1 9.5 Tf 60 469.34999999999934 Td (signals \(never applied silently\). Visual: auto-read with Bhashini TTS and retake guidance. Hearing:) Tj ET
+BT /F1 9.5 Tf 60 456.52499999999935 Td (captions, vibration and a visual flash on results, and live two-language captions of staff speech in the) Tj ET
+BT /F1 9.5 Tf 60 443.69999999999936 Td (interpreter. Speech: an 8-phrase board with the destination filled in, shown large and spoken in the) Tj ET
+BT /F1 9.5 Tf 60 430.8749999999994 Td (staff language, plus type-to-speak. Ageing and motor: larger text and slower speech; bigger targets and) Tj ET
+BT /F1 9.5 Tf 60 418.0499999999994 Td (fewer taps.) Tj ET
+BT /F1 9.5 Tf 50 403.2249999999994 Td (-) Tj ET
+BT /F1 9.5 Tf 60 403.2249999999994 Td (Local Tesseract OCR is now the default because English cloud OCR was poor in testing \(below\). Cloud OCR) Tj ET
+BT /F1 9.5 Tf 60 390.3999999999994 Td (remains selectable and falls back locally on errors.) Tj ET
+BT /F1 9.5 Tf 50 375.5749999999994 Td (-) Tj ET
+BT /F1 9.5 Tf 60 375.5749999999994 Td (Installable web app \(PWA\) for Android phones, with offline app shell and secure-origin checks.) Tj ET
+BT /F2 11.5 Tf 48 353.74999999999943 Td (2. Experiments run so far and results) Tj ET
+BT /F1 9.5 Tf 48 335.22499999999945 Td (Live checks used the team-approved AnuvaadHub \(Bhashini\) models through the app's own adapters, with) Tj ET
+BT /F1 9.5 Tf 48 322.39999999999947 Td (synthetic inputs only \(no personal photos or voices\).) Tj ET
+BT /F1 9.5 Tf 50 304.5749999999995 Td (-) Tj ET
+BT /F1 9.5 Tf 60 304.5749999999995 Td (Machine translation \(IndicTrans2\): en->hi, en->te, hi->en, te->en and direct hi<->te all reproduced the) Tj ET
+BT /F1 9.5 Tf 60 291.7499999999995 Td (test sentence exactly \("The exit is on the right."\). Latency 0.3-1.6 s per call. The interpreter now) Tj ET
+BT /F1 9.5 Tf 60 278.9249999999995 Td (uses the direct hi<->te model instead of pivoting through English \(one hop, 2.3 s including Telugu) Tj ET
+BT /F1 9.5 Tf 60 266.0999999999995 Td (speech\).) Tj ET
+BT /F1 9.5 Tf 50 251.27499999999952 Td (-) Tj ET
+BT /F1 9.5 Tf 60 251.27499999999952 Td (TTS: valid 22.05 kHz WAV in all three languages; 1.9 s \(en\), 8.6 s \(hi\), 2.0 s \(te\). Hindi TTS is the) Tj ET
+BT /F1 9.5 Tf 60 238.44999999999953 Td (slowest step in the chain.) Tj ET
+BT /F1 9.5 Tf 50 223.62499999999955 Td (-) Tj ET
+BT /F1 9.5 Tf 60 223.62499999999955 Td (ASR on TTS-generated speech resampled to 16 kHz: exact text back in English and Hindi, Telugu with one) Tj ET
+BT /F1 9.5 Tf 60 210.79999999999956 Td (missing space; 1.0 / 6.8 / 0.7 s. This is clean synthetic speech, not noisy street audio.) Tj ET
+BT /F1 9.5 Tf 50 195.97499999999957 Td (-) Tj ET
+BT /F1 9.5 Tf 60 195.97499999999957 Td (OCR: cloud English OCR read "EMERGENCY EXIT" as "I RG - EXI" \(poor\) and once returned HTTP 500. Cloud) Tj ET
+BT /F1 9.5 Tf 60 183.14999999999958 Td (Hindi was exact; cloud Telugu had one conjunct error \(5.4-6.5 s\). Local Tesseract read a coloured EXIT) Tj ET
+BT /F1 9.5 Tf 60 170.3249999999996 Td (sign as "EXIT" at 96% confidence, the English fixture at 95% and the Hindi fixture exactly at 90%, all) Tj ET
+BT /F1 9.5 Tf 60 157.4999999999996 Td (with no network.) Tj ET
+BT /F1 9.5 Tf 50 142.6749999999996 Td (-) Tj ET
+BT /F1 9.5 Tf 60 142.6749999999996 Td (Full Ask chain with the LLM \(gpt-oss-120b on Groq\) on a bus-board example: a Hindi question finished in) Tj ET
+BT /F1 9.5 Tf 60 129.84999999999962 Td (3.0 s before speech \(MT 1.6 s, LLM 0.9 s, MT 0.5 s\); a Telugu question in 1.4 s. Asked whether the bus) Tj ET
+BT /F1 9.5 Tf 60 117.02499999999962 Td (goes to the airport, the model answered that the sign does not mention it and referred the user to) Tj ET
+BT /F1 9.5 Tf 60 104.19999999999962 Td (staff, rather than inventing a stop.) Tj ET
+BT /F1 8.5 Tf 48 26 Td (Team 31 | M2 | Megathon 2026 | 1 / 2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3669 >>
+stream
+0.10 0.26 0.19 rg
+BT /F1 9.5 Tf 50 800 Td (-) Tj ET
+BT /F1 9.5 Tf 60 800 Td (Error analysis led to fixes: Hindi and Telugu exit and warning signs were misclassified because) Tj ET
+BT /F1 9.5 Tf 60 787.175 Td (JavaScript word boundaries are ASCII-only; any number made a sign a "bus board"; arrows were dropped) Tj ET
+BT /F1 9.5 Tf 60 774.3499999999999 Td (from speech; and an English board read by a Hindi speaker was sent through the Hindi->English model. All) Tj ET
+BT /F1 9.5 Tf 60 761.5249999999999 Td (four are fixed and covered by tests.) Tj ET
+BT /F2 11.5 Tf 48 739.6999999999998 Td (3. Progress on testing) Tj ET
+BT /F1 9.5 Tf 50 721.1749999999998 Td (-) Tj ET
+BT /F1 9.5 Tf 60 721.1749999999998 Td (90 automated tests \(Node test runner\) pass with 0 skipped. They cover every provider contract \(multipart) Tj ET
+BT /F1 9.5 Tf 60 708.3499999999998 Td (OCR/ASR, JSON MT/TTS, chunking at 50 and 30 words, WAV validation\), LLM request formats for three) Tj ET
+BT /F1 9.5 Tf 60 695.5249999999997 Td (providers, grounding and fallback behaviour, cross-language Ask, vision parsing, photo-quality and) Tj ET
+BT /F1 9.5 Tf 60 682.6999999999997 Td (camera-framing thresholds, condition-inference thresholds \(21 tests\) and HTTP routes.) Tj ET
+BT /F1 9.5 Tf 50 667.8749999999997 Td (-) Tj ET
+BT /F1 9.5 Tf 60 667.8749999999997 Td (Graceful failure is tested explicitly: a missing or failing provider, LLM or translation always returns) Tj ET
+BT /F1 9.5 Tf 60 655.0499999999996 Td (a labelled fallback \(rule-based answer, English text, browser speech\) instead of an error or a silent) Tj ET
+BT /F1 9.5 Tf 60 642.2249999999996 Td (guess.) Tj ET
+BT /F1 9.5 Tf 50 627.3999999999995 Td (-) Tj ET
+BT /F1 9.5 Tf 60 627.3999999999995 Td (Browser end-to-end runs: photo upload -> quality check -> local OCR -> read-back -> confirm ->) Tj ET
+BT /F1 9.5 Tf 60 614.5749999999995 Td (explanation in Hindi; examples; phrase board \(Hindi -> Telugu staff phrase\); hearing alerts. AI paths) Tj ET
+BT /F1 9.5 Tf 60 601.7499999999994 Td (\(vision, AI-led output, plain-assistant comparison, Ask\) were exercised end to end against a local mock) Tj ET
+BT /F1 9.5 Tf 60 588.9249999999994 Td (model; live vision checks are pending a key.) Tj ET
+BT /F2 11.5 Tf 48 567.0999999999993 Td (4. Plan for the remaining time) Tj ET
+BT /F1 9.5 Tf 50 548.5749999999994 Td (-) Tj ET
+BT /F1 9.5 Tf 60 548.5749999999994 Td (Connect the vision model and evaluate it on about 20 real street photos across the three scripts:) Tj ET
+BT /F1 9.5 Tf 60 535.7499999999993 Td (readable rate, agreement with local OCR, and retake prompts on deliberately blurred shots.) Tj ET
+BT /F1 9.5 Tf 50 520.9249999999993 Td (-) Tj ET
+BT /F1 9.5 Tf 60 520.9249999999993 Td (Rehearse the live Bhashini exchange with a judge-supplied prompt \(speech in, speech out, across two) Tj ET
+BT /F1 9.5 Tf 60 508.0999999999993 Td (languages\) on an Android phone with TalkBack, and record noisy-speech ASR results.) Tj ET
+BT /F1 9.5 Tf 50 493.2749999999993 Td (-) Tj ET
+BT /F1 9.5 Tf 60 493.2749999999993 Td (Record one demo per condition and a raw-versus-accessible side by side. Then the final report, a) Tj ET
+BT /F1 9.5 Tf 60 480.4499999999993 Td (captioned 4-minute video and slides. Limitations stay explicit: no live location, timetables or verified) Tj ET
+BT /F1 9.5 Tf 60 467.6249999999993 Td (walking routes.) Tj ET
+BT /F1 8.5 Tf 48 452.79999999999933 Td (Third-party services and libraries \(Bhashini/AnuvaadHub models, IndicTrans2, gpt-oss-120b via Groq, Tesseract.js\) are) Tj ET
+BT /F1 8.5 Tf 48 441.3249999999993 Td (credited in README.md.) Tj ET
+BT /F1 8.5 Tf 48 26 Td (Team 31 | M2 | Megathon 2026 | 2 / 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000007299 00000 n 
+0000007435 00000 n 
+0000011156 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+11292
+%%EOF

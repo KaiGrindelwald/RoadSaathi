@@ -1,0 +1,69 @@
+/* RoadSaathi phone polish. Media-queried only: desktop layout is untouched. */
+.install-app{font-size:13px;white-space:nowrap}
+.install-app[hidden]{display:none!important}
+
+@media(max-width:600px){
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  header{height:auto;min-height:60px;padding:8px 16px;gap:8px 10px;flex-wrap:wrap}
+  .brand{font-size:21px}
+  .brand-icon{width:32px;height:32px;margin-right:8px;border-radius:9px}
+  .tag{display:none}
+  #connection{margin-left:auto;font-size:11px;padding:6px 10px;max-width:50%;text-align:center}
+  .install-app{min-height:40px;padding:6px 12px}
+  main{padding:0 16px}
+  .intro{padding:22px 0 12px;min-height:0}
+  .sign-art{display:none}
+  .intro h1{font-size:32px;letter-spacing:-1px;margin:12px 0}
+  .intro p{font-size:15px}
+  .hero-tags{gap:6px 14px;margin-top:14px}
+  .settings{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px;margin:8px 0 18px;align-items:end}
+  .settings label{font-size:12px;min-width:0}
+  .settings select{max-width:none;width:100%}
+  .settings button{width:100%}
+  .workspace{grid-template-columns:1fr;gap:16px}
+  .panel{padding:18px;border-radius:14px}
+  button,select,input[type=text],textarea{min-height:48px;font-size:16px}
+  button{padding:12px 16px}
+  .samples{gap:8px}
+  .samples button{font-size:15px;padding:10px 14px;flex:1 1 auto}
+  .actions{gap:8px}
+  .actions button{font-size:15px;flex:1 1 auto}
+  .upload{min-height:132px;padding:12px;text-align:center}
+  .upload strong{font-size:16px}
+  .upload span:last-of-type{font-size:12px}
+  .sample-heading{font-size:13px}
+  .check{font-size:14px;margin:14px 0}
+  .check input{width:24px;height:24px}
+  .text-label{font-size:15px}
+  textarea{min-height:140px}
+  #destination{width:100%}
+  .row{flex-wrap:wrap}
+  #record{width:100%}
+  .primary{width:100%;min-height:54px;font-size:17px}
+  .input-panel .primary{position:sticky;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:5;box-shadow:0 6px 18px rgba(20,61,50,.35)}
+  .mode-note{font-size:12px!important}
+  #empty{padding:32px 8px 28px}
+  .comparison{grid-template-columns:1fr}
+  .phrase-panel{margin:16px 0 28px;padding:18px;grid-template-columns:1fr;gap:16px}
+  .phrases button{width:100%;font-size:16px;text-align:left}
+  #phraseDisplay{font-size:24px;padding:18px}
+  .pipeline p{font-size:12px}
+  #notice{font-size:14px}
+  footer{padding:14px 0 calc(22px + env(safe-area-inset-bottom,0px));font-size:11px}
+  footer span{float:none;display:block;margin-top:4px}
+}
+
+@media(max-width:420px){
+  header{padding:8px 12px}
+  .brand{font-size:19px}
+  main{padding:0 12px}
+  .intro h1{font-size:28px}
+  .settings{padding:12px;gap:10px}
+  .panel{padding:14px}
+  .hero-tags span{font-size:11px}
+  #connection{font-size:10px;padding:5px 8px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}

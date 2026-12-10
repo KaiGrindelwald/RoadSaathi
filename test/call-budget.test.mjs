@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {CallBudget} from '../lib/call-budget.mjs';
+import {mkdtemp,unlink,rmdir} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import path from 'node:path';
+test('repeated and simultaneous requests use one remote call',async()=>{const b=new CallBudget();let calls=0;const op=async()=>{calls++;return {value:'EXIT'};};const results=await Promise.all([b.run('ocr','photo',op),b.run('ocr','photo',op)]);assert.equal(calls,1);assert.equal(results[1].cacheHit,true);assert.equal((await b.run('ocr','photo',op)).cacheHit,true);assert.equal((await b.summary()).models[0].used,1);});
+test('hourly budget is enforced per model and rolls forward',async()=>{let now=1000;const b=new CallBudget({limit:2,now:()=>now});const op=async()=>({value:'ok'});await b.run('ocr-en','a',op);await b.run('ocr-en','b',op);await assert.rejects(b.run('ocr-en','c',op),e=>e.status===429);await b.run('ocr-hi','c',op);now+=3600001;await b.run('ocr-en','c',op);assert.equal((await b.summary()).models.find(m=>m.model==='ocr-en').used,1);});
+test('failed requests consume allowance and never trigger retries',async()=>{const b=new CallBudget({limit:1});let calls=0;await assert.rejects(b.run('ocr','a',async()=>{calls++;throw new Error('offline');}));await assert.rejects(b.run('ocr','a',async()=>{calls++;return {value:'ok'};}),e=>e.status===429);assert.equal(calls,1);});
+test('cache and hourly count survive a server restart',async()=>{const folder=await mkdtemp(path.join(tmpdir(),'signsaathi-budget-'));const file=path.join(folder,'budget.json');try{const a=new CallBudget({file,limit:1});await a.run('ocr','photo',async()=>({value:'EXIT'}));const b=new CallBudget({file,limit:1});const r=await b.run('ocr','photo',async()=>{throw new Error('should use persisted cache');});assert.equal(r.cacheHit,true);await assert.rejects(b.run('ocr','other-photo',async()=>({value:'other'})),e=>e.status===429);}finally{await unlink(file).catch(()=>{});await unlink(file+'.tmp').catch(()=>{});await rmdir(folder);}});

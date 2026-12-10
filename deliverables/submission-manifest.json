@@ -1,0 +1,40 @@
+{
+  "team": 31,
+  "files": {
+    "M1.pdf": {
+      "bytes": 3300,
+      "sha256": "112da30e10377548a7bbc414b6a0f86f9df106238caae70a2f7f081f5374098a"
+    },
+    "M2.pdf": {
+      "bytes": 11537,
+      "sha256": "693ab87bc2cc10d78ecfca0941b9947d652c22d4999acad90e36b0ec5a279ef4"
+    },
+    "final_report.pdf": {
+      "bytes": 8038,
+      "sha256": "489fb2dd6c30b80d5ce1a972ea0275f96eb711eb3056fcb904a7ed4b51d48fdf"
+    },
+    "slides.pdf": {
+      "bytes": 721452,
+      "sha256": "2c8e68a84430a84bffd199c5f1a9333564c04c8a957d16ee0b51e4ae5f9e2c0c"
+    },
+    "Team31-presentation.pptx": {
+      "bytes": 150861,
+      "sha256": "85056f777be8c307d81ae02a96a1cb90819931e2d2becfbe56bc0bf30616f278"
+    },
+    "Team31-demo.mp4": {
+      "bytes": 1577305,
+      "sha256": "71a01f9be5579c02acdf756b9b667b4eb7dae6abaa33ddbbedbcc4e46d5f400d"
+    },
+    "Team31-code.zip": {
+      "bytes": 2273690,
+      "sha256": "9bac6c169e8a17c4fa18cba477e45a1c6f71c085595cc6414bcad681eafa1a26"
+    },
+    "RoadSaathi-debug.apk": {
+      "bytes": 8285444,
+      "sha256": "ca8d9f21b6321aed0c2160987d4cae34b966cdbdbd56409510abff6537f4ff3e"
+    }
+  },
+  "phoneTesting": "pending",
+  "backend": "User-configured HTTPS; temporary PC demo is not stable hosting",
+  "formSubmission": "User will upload and submit"
+}

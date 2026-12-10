@@ -1,0 +1,35 @@
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+#condition-dialog{border:2px solid #174e3c;border-radius:14px;padding:26px;max-width:min(680px,94vw);width:100%;background:#fff;color:#143d32;font-family:Arial,sans-serif;box-shadow:0 20px 60px rgba(20,61,50,.35)}
+#condition-dialog::backdrop{background:rgba(20,61,50,.6)}
+#condition-dialog h2{margin:0 0 8px;font-size:1.5rem;color:#174e3c}
+#condition-dialog p{margin:0 0 16px;color:#65746d;line-height:1.45}
+.condition-langs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.condition-langs button{padding:8px 14px;border:1px solid #dce3da;border-radius:9px;background:#f6f7f2;color:#143d32;font:inherit;cursor:pointer}
+.condition-langs button[aria-pressed="true"]{background:#174e3c;color:#fff;border-color:#174e3c}
+.condition-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.condition-option{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:72px;padding:14px 16px;text-align:left;border:2px solid #dce3da;border-radius:12px;background:#f6f7f2;color:#143d32;font:inherit;cursor:pointer}
+.condition-option strong{font-size:1.1rem}
+.condition-option span{font-size:.9rem;color:#65746d}
+.condition-option:hover,.condition-option:focus-visible{border-color:#174e3c;background:#fff}
+.condition-skip{margin-top:16px;min-height:48px;padding:10px 22px;border:2px solid #174e3c;border-radius:12px;background:transparent;color:#174e3c;font:inherit;font-weight:700;cursor:pointer}
+#condition-dialog button:focus-visible,#condition-toasts button:focus-visible{outline:3px solid #d59b27;outline-offset:2px}
+#condition-toasts{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;width:min(560px,94vw);pointer-events:none}
+.condition-toast{pointer-events:auto;background:#fff;border:2px solid #174e3c;border-left-width:8px;border-radius:12px;padding:14px 16px;box-shadow:0 10px 30px rgba(20,61,50,.3);color:#143d32;font-family:Arial,sans-serif}
+.condition-toast p{margin:0 0 6px;line-height:1.4}
+.condition-prompt{font-weight:700}
+.condition-why{color:#65746d;font-size:.9rem}
+.condition-keys{color:#65746d;font-size:.78rem}
+.condition-buttons{display:flex;gap:10px;margin-top:10px}
+.condition-buttons button{min-height:44px;padding:8px 20px;border:2px solid #174e3c;border-radius:10px;background:#fff;color:#174e3c;font:inherit;font-weight:700;cursor:pointer}
+.condition-buttons .condition-apply{background:#174e3c;color:#fff}
+.high-contrast #condition-dialog,.high-contrast .condition-toast{border-color:#000;color:#000}
+.high-contrast .condition-toast p,.high-contrast #condition-dialog p,.high-contrast .condition-option span{color:#092618}
+.large #condition-dialog,.large .condition-toast{font-size:1.2rem}
+/* Motor assist: larger touch targets and spacing (not just bigger text). */
+body.motor-assist button,body.motor-assist select,body.motor-assist input[type="text"],body.motor-assist textarea,body.motor-assist .upload,body.motor-assist summary{min-height:56px}
+body.motor-assist button,body.motor-assist select{padding:14px 22px}
+body.motor-assist .check{padding:10px 0}
+body.motor-assist input[type="checkbox"]{width:28px;height:28px}
+body.motor-assist .samples,body.motor-assist .phrases,body.motor-assist .actions,body.motor-assist .settings,body.motor-assist .row{gap:16px}
+body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+@media (prefers-reduced-motion:reduce){#condition-toasts,.condition-toast{transition:none;animation:none}}

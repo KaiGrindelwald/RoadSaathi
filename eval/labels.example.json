@@ -1,0 +1,6 @@
+[
+  {"file": "bus-board-01.jpg", "language": "en", "text": "218 PATANCHERU MIYAPUR AMEERPET", "signType": "bus"},
+  {"file": "exit-hi-01.jpg", "language": "hi", "text": "निकास दाहिनी ओर", "signType": "exit"},
+  {"file": "shop-te-01.jpg", "language": "te", "text": "మెడికల్ షాప్", "signType": "shop"},
+  {"file": "blurred-01.jpg", "language": "en", "text": "", "expectReadable": false}
+]

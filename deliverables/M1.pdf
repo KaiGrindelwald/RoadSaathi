@@ -1,0 +1,63 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [6 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 2648 >>
+stream
+0.10 0.26 0.19 rg
+BT /F2 17 Tf 48 792 Td (TEAM 31 | M1: APPROACH) Tj ET
+BT /F1 12 Tf 48 758.86 Td (RoadSaathi: Accessible city signage) Tj ET
+BT /F2 12 Tf 48 724.82 Td (Problem) Tj ET
+BT /F1 12 Tf 48 698.7800000000001 Td (Understanding bus boards, exit signs and public warnings can be difficult for) Tj ET
+BT /F1 12 Tf 48 681.7400000000001 Td (people with visual, hearing or speech impairments, especially when signs use) Tj ET
+BT /F1 12 Tf 48 664.7000000000002 Td (unfamiliar languages. We focus on making this information accessible in English,) Tj ET
+BT /F1 12 Tf 48 647.6600000000002 Td (Hindi and Telugu on an ordinary phone or laptop.) Tj ET
+BT /F2 12 Tf 48 615.6200000000002 Td (Proposed idea) Tj ET
+BT /F1 12 Tf 48 589.5800000000003 Td (Turn a photographed sign or spoken question into a short, understandable) Tj ET
+BT /F1 12 Tf 48 572.5400000000003 Td (explanation. Provide spoken summaries and screen-reader support for visual) Tj ET
+BT /F1 12 Tf 48 555.5000000000003 Td (access, captions for hearing access, and typed input and a phrase board for) Tj ET
+BT /F1 12 Tf 48 538.4600000000004 Td (speech access. Users can simplify answers and confirm recognised words before) Tj ET
+BT /F1 12 Tf 48 521.4200000000004 Td (relying on them.) Tj ET
+BT /F2 12 Tf 48 489.3800000000004 Td (High-level approach) Tj ET
+BT /F1 12 Tf 48 463.3400000000004 Td (Photo or speech -> text recognition -> translation -> AI interpretation ->) Tj ET
+BT /F1 12 Tf 48 446.30000000000035 Td (accessible text and speech.) Tj ET
+BT /F1 12 Tf 48 422.26000000000033 Td (Combine local OCR with Bhashini speech recognition, translation and speech) Tj ET
+BT /F1 12 Tf 48 405.2200000000003 Td (synthesis. Adapt output to the user's preferred language and accessibility) Tj ET
+BT /F1 12 Tf 48 388.1800000000003 Td (needs. Handle uncertain readings and service failures through correction and) Tj ET
+BT /F1 12 Tf 48 371.14000000000027 Td (local fallbacks. Describe observed signs without claiming a verified walking) Tj ET
+BT /F1 12 Tf 48 354.10000000000025 Td (route.) Tj ET
+BT /F2 12 Tf 48 322.06000000000023 Td (Planned testing) Tj ET
+BT /F1 12 Tf 48 296.0200000000002 Td (Test representative signs and spoken questions in all three languages, including) Tj ET
+BT /F1 12 Tf 48 278.9800000000002 Td (unclear images and network failures. Check recognition accuracy, preservation of) Tj ET
+BT /F1 12 Tf 48 261.94000000000017 Td (meaning, response time, keyboard and screen-reader use, captions, and) Tj ET
+BT /F1 12 Tf 48 244.90000000000018 Td (phrase-board interactions. Seek user feedback where possible.) Tj ET
+BT /F1 9 Tf 48 30 Td (Team 31 | 1 / 1 | Megathon 2026) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000002960 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3096
+%%EOF

@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {explainSign,samples} from '../lib/signs.mjs';
+import {substitute} from '../lib/providers.mjs';
+import {server} from '../server.mjs';
+test('empty OCR asks for another photo instead of inventing a sign',()=>{const r=explainSign({text:' '});assert.equal(r.type,'unknown');assert.equal(r.needsConfirmation,true);});
+test('bus interpretation reports actual stops and destination match',()=>{const r=explainSign({text:samples.bus.text,destination:'Miyapur',confirmed:true});assert.equal(r.type,'bus');assert(r.points.some(p=>p.includes('destination appears')));assert(r.points.some(p=>p.includes('3')));assert.equal(r.needsConfirmation,false);});
+test('missing destination never recommends boarding',()=>{const r=explainSign({text:samples.bus.text,destination:'Airport'});assert(r.points.some(p=>p.includes('does not appear')));});
+test('printed arrow does not become a verified walking instruction',()=>{const r=explainSign({text:samples.exit.text,confirmed:true});assert(r.points.some(p=>p.includes('printed on the sign')));assert(r.caution.includes('have not been verified'));});
+test('Hindi and Telugu produce localized explanations',()=>{assert(explainSign({text:samples.exit.text,language:'hi'}).title.includes('निकास'));assert(explainSign({text:samples.exit.text,language:'te'}).title.includes('నిష్క్రమణ'));});
+test('provider placeholders preserve nested payloads and reject missing secrets',()=>{assert.deepEqual(substitute({input:[{text:'${text}',language:'${language}'}]},{text:'hello',language:'te'}),{input:[{text:'hello',language:'te'}]});assert.throws(()=>substitute('${ENV:SIGN_TEST_MISSING_SECRET}',{}),/Missing configured value/);});
+test('HTTP routes return explanation, honest status, and missing-provider errors',async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base=`http://127.0.0.1:${server.address().port}`;try{const status=await (await fetch(base+'/api/status')).json();assert.equal(typeof status.tasks.ocr,'boolean');const res=await fetch(base+'/api/explain',{method:'POST',body:JSON.stringify({text:samples.warning.text})});assert.equal(res.status,200);assert.equal((await res.json()).type,'warning');const missing=await fetch(base+'/api/task/asr',{method:'POST',body:'{}'});assert.equal(missing.status,503);const index=await fetch(base+'/');assert.equal(index.status,200);assert((await index.text()).includes('RoadSaathi'));}finally{await new Promise(r=>server.close(r));}});

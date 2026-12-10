@@ -1,0 +1,99 @@
+{
+  "note": "Copy to providers.local.json. Set approved model URLs for each language/direction. Tokens remain in .env. Payload formats are implemented from the supplied API specification.",
+  "tasks": {
+    "ocr": {
+      "models": {
+        "en": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:OCR_EN_TOKEN}"
+          }
+        },
+        "hi": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:OCR_HI_TOKEN}"
+          }
+        },
+        "te": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:OCR_TE_TOKEN}"
+          }
+        }
+      }
+    },
+    "asr": {
+      "models": {
+        "en": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:ASR_EN_TOKEN}"
+          }
+        },
+        "hi": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:ASR_HI_TOKEN}"
+          }
+        },
+        "te": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:ASR_TE_TOKEN}"
+          }
+        }
+      }
+    },
+    "tts": {
+      "models": {
+        "en": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:TTS_EN_TOKEN}"
+          }
+        },
+        "hi": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:TTS_HI_TOKEN}"
+          }
+        },
+        "te": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:TTS_TE_TOKEN}"
+          }
+        }
+      }
+    },
+    "translation": {
+      "models": {
+        "hi-en": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:MT_HI_EN_TOKEN}"
+          }
+        },
+        "en-hi": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:MT_EN_HI_TOKEN}"
+          }
+        },
+        "te-en": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:MT_TE_EN_TOKEN}"
+          }
+        },
+        "en-te": {
+          "url": "",
+          "headers": {
+            "access-token": "${ENV:MT_EN_TE_TOKEN}"
+          }
+        }
+      }
+    }
+  }
+}

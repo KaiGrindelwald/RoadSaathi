@@ -1,0 +1,11 @@
+import {cp,mkdir,readFile,writeFile} from 'node:fs/promises';
+import {build} from 'esbuild';
+await import('./android-assets.mjs');
+await mkdir('.android-web',{recursive:true});
+await cp('public','.android-web',{recursive:true});
+await build({entryPoints:['public/native-entry.js'],bundle:true,format:'esm',external:['./app.js','./api-config.js','./api-client.js'],outfile:'.android-web/native-entry.js',target:'chrome109'});
+let html=await readFile('.android-web/index.html','utf8');
+html=html.replace('<meta name="viewport" content="width=device-width,initial-scale=1">','<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">');
+html=html.replace('<title>',`<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https:; base-uri 'none'; object-src 'none'"><link rel="stylesheet" href="/native.css"><script type="module" src="/native-entry.js"></script><title>`);
+await writeFile('.android-web/index.html',html);
+console.log('Bundled RoadSaathi assets prepared; no server credentials included.');

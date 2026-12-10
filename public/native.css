@@ -1,0 +1,6 @@
+body.android-app{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.android-app button,.android-app summary,.android-app select{min-height:48px;min-width:48px}
+.android-app dialog:not(.message-dialog):not(.interpreter-dialog){max-width:calc(100vw - 24px);max-height:85dvh;overflow:auto}
+.android-app #backendSetup label{display:block;margin-top:1rem}
+.android-app #backendSetup input{width:100%;box-sizing:border-box}
+.android-app input,.android-app textarea{scroll-margin-block:25vh}

@@ -1,0 +1,33 @@
+/* Owned by workstream A: "Ask about this sign" panel. */
+.ask{margin-top:28px;border-top:1px solid var(--line);padding-top:20px}
+.ask[hidden]{display:none}
+.ask h3{margin:0 0 6px;font-size:1.25em}
+.ask-hint{font-size:.8125em;margin:0 0 14px}
+.ask-summary{background:#f3f7ef;border:1px solid var(--line);border-left:3px solid var(--green);border-radius:10px;padding:14px;margin:0 0 16px}
+.ask-summary[hidden]{display:none}
+.ask-summary h4{margin:0 0 6px;font-size:.8125em;color:var(--green)}
+.ask-summary p{margin:0 0 8px;line-height:1.6;color:inherit}
+.ask-log{list-style:none;padding:0;margin:0 0 14px;display:grid;gap:10px}
+.ask-log:empty{display:none}
+.ask-turn{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--paper);max-width:92%}
+.ask-user{justify-self:end;background:#edf4eb}
+.ask-assistant{justify-self:start}
+.ask-role{display:block;font-size:.6875em;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.ask-text{margin:0;color:inherit;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
+.ask-evidence{font-size:.6875em;color:var(--muted);margin:8px 0;line-height:1.5;overflow-wrap:anywhere}
+.ask-label{display:block;font-size:.8125em;font-weight:600;margin:0 0 8px}
+.ask-form{margin:0}
+.ask-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.ask-row input{flex:1 1 14em;min-width:0;min-height:44px;font-size:inherit}
+.ask button{min-height:44px;min-width:44px;font-size:.8125em}
+.ask .ask-send{background:var(--green);color:#fff;border-color:var(--green)}
+.ask .ask-send:hover{background:#24654c}
+.ask button[aria-pressed=true]{background:#fff7e3;border-color:#c79936;color:#745823}
+.ask-status{font-size:.75em;margin:10px 0 0;min-height:1.2em;color:#785116}
+.high-contrast .ask-turn,.high-contrast .ask-summary{border-width:2px}
+.high-contrast .ask-evidence,.high-contrast .ask-role{color:#263b2e}
+.high-contrast .ask .ask-send{background:#003523}
+.large .ask-evidence,.large .ask-role{font-size:.85rem!important}
+@media (max-width:640px){.ask-turn{max-width:100%}}
+
+#serviceDiagnostics li{white-space:pre-line;overflow-wrap:anywhere;margin:12px 0;line-height:1.5}
