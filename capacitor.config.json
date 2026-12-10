@@ -1,0 +1,7 @@
+{
+  "appId": "org.team31.roadsaathi",
+  "appName": "RoadSaathi",
+  "webDir": ".android-web",
+  "server": {"androidScheme": "https"},
+  "android": {"allowMixedContent": false, "captureInput": false}
+}
