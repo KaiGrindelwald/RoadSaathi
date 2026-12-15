@@ -1,3 +1,32 @@
+# Polish pass (Dec 2026)
+
+Verified here: `npm ci && npm test` gives 136 tests: 135 pass, 1 skipped (Tesseract data not downloaded). 3 tests are new; 2 of them fail on the old code.
+
+## Fixed (server.mjs)
+- Hindi/Telugu request bodies could be corrupted. The body reader appended each network chunk to a string, which
+  decodes every chunk on its own. A Devanagari or Telugu character (3 UTF-8 bytes) that straddled a chunk boundary
+  turned into U+FFFD replacement characters before it reached OCR, translation or the LLM. The reader now collects
+  Buffers and decodes once. It also counts bytes as they arrive: the old code re-measured the whole string on every
+  chunk, which is quadratic up to the 10 MB cap.
+- A malformed URL (`/%E0%A4`) made `decodeURIComponent` throw and returned a 500. It now returns 400.
+- A directory path (`/icons/`) returned 500 (EISDIR). It now returns 404.
+
+## Know this before an interview
+- Rate limits key on `req.socket.remoteAddress`. Behind a reverse proxy or load balancer, every user shares the
+  proxy's IP and therefore one bucket. The fix is a trusted-proxy setting that reads `X-Forwarded-For` only from known
+  proxies. Never trust that header from arbitrary clients.
+- Sessions and rate-limit windows are in-process `Map`s, so they reset on restart and don't work across instances.
+  Redis or similar would fix both.
+- The call budget counts failed provider attempts on purpose, so retry storms can't burn the quota.
+
+## Likely interview questions
+1. Why pivot hi↔te through English instead of translating directly? What does pivoting cost in quality?
+2. How do you keep an LLM answer grounded in the OCR'd sign text, and what happens when OCR confidence is low?
+3. Why exchange the access code for a short-lived session token instead of shipping a key in the APK?
+4. How did you test accessibility flows without a physical device? (Be honest: TalkBack testing is still pending.)
+
+---
+
 # Changes in this drop (RoadSaathi mirror)
 
 Source: `IIIT-ECell/megathon26-chamaleon` (private, archived, so recruiters get a 404). Target: a new public repo `KaiGrindelwald/RoadSaathi`.
